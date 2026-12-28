@@ -6,17 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-soupmagister--svg-0d1326?style=for-the-badge&logo=github&logoColor=8b7cff)](https://github.com/soupmagister-svg)
 
-</div>
-
----
-
-## About me
-
-- 🐍 Learning **Python** and building my first projects
-- 🕸️ Into **web scraping**: clean, readable and tested code
-- ⚡ Exploring **async programming** and backend development
-
-## Tech stack
+<br>
 
 ![Python](https://img.shields.io/badge/Python-0d1326?style=flat-square&logo=python&logoColor=8b7cff)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d1326?style=flat-square&logo=javascript&logoColor=fbbf24)
@@ -26,6 +16,16 @@
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1326?style=flat-square&logo=kubernetes&logoColor=8b7cff)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1326?style=flat-square&logo=postgresql&logoColor=60a5fa)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0d1326?style=flat-square&logo=mongodb&logoColor=34d399)
+
+</div>
+
+---
+
+## About me
+
+- 🐍 Learning **Python** and building my first projects
+- 🕸️ Into **web scraping**: clean, readable and tested code
+- ⚡ Exploring **async programming** and backend development
 
 ## GitHub stats
 
