@@ -1,21 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b7cff,100:22d3ee&height=200&section=header&text=Alex&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Python%20learner%20%C2%B7%20Web%20scraping%20%C2%B7%20async&descAlignY=56&descSize=18" width="100%" alt="Alex banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b7cff,100:22d3ee&height=200&section=header&text=Alex&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20software%20developer%20%C2%B7%20Python%20%C2%B7%20backend&descAlignY=56&descSize=18" width="100%" alt="Alex banner" />
 
-<a href="https://github.com/soupmagister-svg"><img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=22&pause=1000&color=8B7CFF&center=true&vCenter=true&width=520&lines=Python+learner;Web+scraping+%26+async+programming;Building+my+portfolio+in+public" alt="Typing SVG" /></a>
+<a href="https://github.com/soupmagister-svg"><img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=22&pause=1000&color=8B7CFF&center=true&vCenter=true&width=520&lines=Future+software+developer;Python+and+backend+development;FastAPI+%C2%B7+databases+%C2%B7+Docker" alt="Typing SVG" /></a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-soupmagister--svg-0d1326?style=for-the-badge&logo=github&logoColor=8b7cff)](https://github.com/soupmagister-svg)
 
 <br>
 
-![Python](https://img.shields.io/badge/Python-0d1326?style=flat-square&logo=python&logoColor=8b7cff)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1326?style=flat-square&logo=javascript&logoColor=fbbf24)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1326?style=flat-square&logo=fastapi&logoColor=22d3ee)
-![Redis](https://img.shields.io/badge/Redis-0d1326?style=flat-square&logo=redis&logoColor=fb7185)
-![Docker](https://img.shields.io/badge/Docker-0d1326?style=flat-square&logo=docker&logoColor=60a5fa)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1326?style=flat-square&logo=kubernetes&logoColor=8b7cff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1326?style=flat-square&logo=postgresql&logoColor=60a5fa)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1326?style=flat-square&logo=mongodb&logoColor=34d399)
+<p>
+<img src="https://img.shields.io/badge/Python-0d1326?style=flat-square&amp;logo=python&amp;logoColor=8b7cff" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-0d1326?style=flat-square&amp;logo=javascript&amp;logoColor=fbbf24" alt="JavaScript" /> <img src="https://img.shields.io/badge/FastAPI-0d1326?style=flat-square&amp;logo=fastapi&amp;logoColor=22d3ee" alt="FastAPI" /> <img src="https://img.shields.io/badge/Redis-0d1326?style=flat-square&amp;logo=redis&amp;logoColor=fb7185" alt="Redis" /> <img src="https://img.shields.io/badge/Docker-0d1326?style=flat-square&amp;logo=docker&amp;logoColor=60a5fa" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-0d1326?style=flat-square&amp;logo=kubernetes&amp;logoColor=8b7cff" alt="Kubernetes" /> <img src="https://img.shields.io/badge/PostgreSQL-0d1326?style=flat-square&amp;logo=postgresql&amp;logoColor=60a5fa" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MongoDB-0d1326?style=flat-square&amp;logo=mongodb&amp;logoColor=34d399" alt="MongoDB" />
+</p>
 
 </div>
 
@@ -24,8 +19,9 @@
 ## About me
 
 - 🐍 Learning **Python** and building my first projects
-- 🕸️ Into **web scraping**: clean, readable and tested code
-- ⚡ Exploring **async programming** and backend development
+- ⚙️ Exploring **backend development** with **FastAPI**
+- 🗄️ Practicing with **PostgreSQL, MongoDB** and **Docker**
+- 🎯 Goal: become a **software developer**
 
 ## GitHub stats
 
@@ -38,3 +34,4 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soupmagister-svg&amp;bg_color=0d1326&amp;color=c9d1e8&amp;line=8b7cff&amp;point=22d3ee&amp;area=true&amp;hide_border=true&amp;custom_title=Alex%27s%20Contribution%20Graph" alt="Alex's activity graph" width="100%" />
 
 </div>
+
