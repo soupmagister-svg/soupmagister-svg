@@ -36,15 +36,3 @@
 <img src="https://streak-stats.demolab.com?user=soupmagister-svg&amp;hide_border=true&amp;background=0d1326&amp;border=1c2745&amp;stroke=1c2745&amp;ring=8b7cff&amp;fire=22d3ee&amp;currStreakNum=c9d1e8&amp;sideNums=c9d1e8&amp;currStreakLabel=8b7cff&amp;sideLabels=8b7cff&amp;dates=6b7a9e&amp;border_radius=16" alt="GitHub streak" />
 
 </div>
-
-## Contacts
-
-_Coming soon._
-
----
-
-<div align="center">
-
-**Alex**
-
-</div>
