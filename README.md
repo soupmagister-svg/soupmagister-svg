@@ -60,8 +60,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=soupmagister-svg&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;title_color=8b7cff&amp;icon_color=22d3ee&amp;text_color=c9d1e8&amp;bg_color=0d1326&amp;border_radius=16" alt="Alex's GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soupmagister-svg&amp;layout=compact&amp;hide_border=true&amp;title_color=8b7cff&amp;text_color=c9d1e8&amp;bg_color=0d1326&amp;border_radius=16&amp;langs_count=6" alt="Top languages" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=soupmagister-svg&amp;theme=github_dark&amp;bg_color=0d1326&amp;border_color=1c2745&amp;title_color=8b7cff&amp;text_color=c9d1e8&amp;icon_color=22d3ee" alt="Alex's GitHub summary" />
 
 <img src="https://streak-stats.demolab.com?user=soupmagister-svg&amp;hide_border=true&amp;background=0d1326&amp;border=1c2745&amp;stroke=1c2745&amp;ring=8b7cff&amp;fire=22d3ee&amp;currStreakNum=c9d1e8&amp;sideNums=c9d1e8&amp;currStreakLabel=8b7cff&amp;sideLabels=8b7cff&amp;dates=6b7a9e&amp;border_radius=16" alt="GitHub streak" />
 
